@@ -1,18 +1,17 @@
-<p><img src="images/bg.png" alt="bg"></p>
-<h1 align="center">Hi there , I'm Jince👏</h1>
-<p align="center">我是一名00后全栈开发😊，平时还喜欢写作✍️，听歌🎵，喝茶🍵还有煮咖啡☕，运动喜欢钓鱼🎣和台球🎱。</p>
+<a href="https://github.com/jince-boy?tab=repositories" title="浏览全部项目"><img width="100%" src="./profile/sky.svg" alt="Jince · 全栈开发者 · 做一个漫长的梦"></a>
+
+<!-- profile:start -->
+<p align="center"><a href="https://github.com/jince-boy/OpenDesktop" title="jince-boy/OpenDesktop · TypeScript · 3 stars · 0 forks"><picture><source media="(max-width: 700px)" srcset="./profile/pin-1-small.svg"><img width="32%" src="./profile/pin-1.svg" alt="jince-boy/OpenDesktop · TypeScript · 3 stars · 0 forks"></picture></a> <a href="https://github.com/jince-boy/whim" title="jince-boy/whim · Java · 2 stars · 1 forks"><picture><source media="(max-width: 700px)" srcset="./profile/pin-2-small.svg"><img width="32%" src="./profile/pin-2.svg" alt="jince-boy/whim · Java · 2 stars · 1 forks"></picture></a> <a href="https://github.com/jince-boy/SuishouTransfer" title="jince-boy/SuishouTransfer · Vue · 0 stars · 0 forks"><picture><source media="(max-width: 700px)" srcset="./profile/pin-3-small.svg"><img width="32%" src="./profile/pin-3.svg" alt="jince-boy/SuishouTransfer · Vue · 0 stars · 0 forks"></picture></a></p>
+
+<a href="https://github.com/jince-boy?tab=repositories&amp;sort=stargazers" title="按 Star 排序查看仓库 · 近 365 天贡献 497 次，当前连续 2 天，最长连续 12 天，获 25 Stars。TypeScript 34.1%, Java 23.1%, Go 17.0%, Other 13.6%, Vue 8.1%, PHP 4.1%"><picture><source media="(max-width: 700px)" srcset="./profile/activity-small.svg"><img width="100%" src="./profile/activity.svg" alt="近 365 天贡献 497 次，当前连续 2 天，最长连续 12 天，获 25 Stars。TypeScript 34.1%, Java 23.1%, Go 17.0%, Other 13.6%, Vue 8.1%, PHP 4.1%"></picture></a>
+<!-- profile:end -->
+
+<details>
+<summary><strong>按语言浏览项目 · 贡献日历</strong></summary>
 <br>
-<h2 align="center">常用的开发语言🧑‍💻</h2>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/JAVA-eb4d4b" alt="java">
-  <img src="https://img.shields.io/badge/PHP-36BCF7" alt="php">
-  <img src="https://img.shields.io/badge/GOLAND-f0932b" alt="goland">
-  <img src="https://img.shields.io/badge/PYTHON-6ab04c" alt="python">
-  <img src="https://img.shields.io/badge/TYPESCRIPT-e056fd" alt="typescript">
-  <img src="https://img.shields.io/badge/JavaScript-30336b" alt="javascript">
+  <a href="https://github.com/jince-boy?tab=repositories&amp;language=java&amp;type=source" title="Java"><img src="./profile/tools/Java.svg" alt="Java" width="12%"></a> <a href="https://github.com/jince-boy?tab=repositories&amp;language=typescript&amp;type=source" title="TypeScript"><img src="./profile/tools/TypeScript.svg" alt="TypeScript" width="12%"></a> <a href="https://github.com/jince-boy?tab=repositories&amp;language=go&amp;type=source" title="Go"><img src="./profile/tools/Go.svg" alt="Go" width="12%"></a> <a href="https://github.com/jince-boy?tab=repositories&amp;language=vue&amp;type=source" title="Vue"><img src="./profile/tools/Vue.svg" alt="Vue" width="12%"></a> <a href="https://github.com/jince-boy?tab=repositories&amp;language=php&amp;type=source" title="PHP"><img src="./profile/tools/PHP.svg" alt="PHP" width="12%"></a> <a href="https://github.com/jince-boy?tab=repositories&amp;language=python&amp;type=source" title="Python"><img src="./profile/tools/Python.svg" alt="Python" width="12%"></a> <a href="https://github.com/jince-boy?tab=repositories&amp;language=javascript&amp;type=source" title="JavaScript"><img src="./profile/tools/JavaScript.svg" alt="JavaScript" width="12%"></a>
 </p>
-<h2 align="center">我的状态😎</h2>
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jince-boy&show_icons=true&theme=radical" alt="统计" height="150px">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jince-boy&layout=compact&theme=tokyonight" alt="统计" height="150px">
-</div>
+<img src="./profile/calendar.svg" width="100%" alt="近一年每日贡献，从深蓝到金色表示当天贡献增加">
+</details>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180" role="img">
+<title>jince-boy/whim</title>
+<style>text{font-family:"Segoe UI",Arial,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+@keyframes float{50%{transform:translateY(-3px)}}
+@keyframes glimmer{0%,100%{opacity:.43}50%{opacity:1}}
+.star{animation:glimmer 3s steps(6) infinite}.float{animation:float 4.6s steps(4) infinite}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path d="M12 0H268v4h8v8h4V168h-4v8h-8v4H12v-4H4v-8H0V12h4V4h8Z" fill="#364c81"/><path d="M12 0H264v4h8v8h4V164h-4v8h-8v4H12v-4H4v-8H0V12h4V4h8Z" transform="translate(2 2)" fill="#192952"/><defs>
+  <linearGradient id="horizon" x2="0" y2="1"><stop stop-color="#343575"/><stop offset=".7" stop-color="#946da7"/><stop offset="1" stop-color="#ffa776"/></linearGradient>
+  <clipPath id="mountains"><path d="M12 0H264v4h8v8h4V134h-4v8h-8v4H12v-4H4v-8H0V12h4V4h8Z" transform="translate(2 2)"/></clipPath>
+ </defs>
+ <g clip-path="url(#mountains)">
+ <rect width="280" height="87" fill="url(#horizon)"/>
+ <rect x="17" y="55" width="2.4" height="2.4" fill="#ffedc6"/><rect x="90" y="47" width="2.4" height="2.4" fill="#ffedc6"/><rect x="37" y="49" width="2.4" height="2.4" fill="#ffedc6"/><rect x="67" y="54" width="2.4" height="2.4" fill="#ffedc6"/><rect x="189" y="55" width="2.4" height="2.4" fill="#ffedc6"/><rect x="209" y="37" width="2.4" height="2.4" fill="#ffedc6"/><rect x="244" y="29" width="2.4" height="2.4" fill="#ffedc6"/>
+ <path class="star" style="animation-delay:-0.4s" transform="translate(57 48) scale(1.8)" fill="#ffeba7" d="M0 -4h1v2h1v1h2v1H2v1H1v2H0V1h-1V0h-2v-1h2v-1h1Z"/><path class="star" style="animation-delay:-2s" transform="translate(215 30) scale(1.6)" fill="#fff3de" d="M0 -4h1v2h1v1h2v1H2v1H1v2H0V1h-1V0h-2v-1h2v-1h1Z"/>
+ <path d="M0 124H0V72H4V72H8V72H12V72H16V72H20V75H24V81H28V84H32V87H36V87H40V87H44V87H48V90H52V90H56V93H60V93H64V93H68V90H72V87H76V84H80V84H84V84H88V84H92V84H96V84H100V81H104V81H108V81H112V81H116V84H120V84H124V84H128V81H132V78H136V78H140V78H144V78H148V78H152V75H156V75H160V72H164V69H168V69H172V69H176V72H180V72H184V75H188V75H192V75H196V78H200V78H204V84H208V87H212V90H216V90H220V90H224V90H228V90H232V90H236V90H240V90H244V90H248V87H252V84H256V84H260V81H264V84H268V84H272V84H276V84H280V81V124Z" fill="#585199"/><path d="M0 124H0V102H4V102H8V99H12V99H16V96H20V96H24V96H28V96H32V93H36V90H40V87H44V84H48V84H52V84H56V84H60V84H64V84H68V84H72V84H76V84H80V84H84V87H88V90H92V90H96V90H100V90H104V87H108V87H112V90H116V90H120V90H124V90H128V90H132V87H136V87H140V90H144V90H148V93H152V96H156V96H160V96H164V96H168V96H172V99H176V102H180V102H184V102H188V99H192V96H196V93H200V93H204V93H208V93H212V90H216V87H220V84H224V84H228V81H232V81H236V84H240V87H244V87H248V87H252V87H256V87H260V87H264V90H268V90H272V93H276V93H280V90V124Z" fill="#2c3972"/><path d="M0 124H0V99H4V99H8V99H12V99H16V99H20V102H24V105H28V108H32V108H36V108H40V108H44V105H48V105H52V105H56V105H60V105H64V102H68V102H72V99H76V96H80V96H84V99H88V99H92V99H96V99H100V99H104V96H108V99H112V99H116V102H120V102H124V102H128V99H132V99H136V96H140V96H144V96H148V96H152V96H156V96H160V93H164V93H168V93H172V93H176V96H180V99H184V102H188V102H192V102H196V102H200V105H204V108H208V108H212V111H216V108H220V108H224V105H228V102H232V102H236V102H240V102H244V102H248V99H252V96H256V96H260V96H264V96H268V99H272V99H276V99H280V99V124Z" fill="#192952"/>
+ <rect y="105" width="280" height="24" fill="#192952"/>
+ </g>
+ <g class="float"><svg x="86" y="6" width="108" height="96" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 32" shape-rendering="crispEdges">
+  
+  <path fill="#7182cd" opacity=".22" d="M8 28h20v1h3v1h-3v1H8v-1H5v-1h3z"/>
+  <path fill="#242553" d="M16 3h4v1h2v1h2v1h2v1h2v1h2v14h-2v1h-2v1h-2v1h-2v1h-2v1h-4v-1h-2v-1h-2v-1h-2v-1H8v-1H6V8h2V7h2V6h2V5h2V4h2z"/>
+  <path fill="#a79bff" d="M16 5h4v1h2v1h2v1h2v1h2v1h-2v1h-2v1h-2v1h-2v1h-4v-1h-2v-1h-2v-1h-2v-1H8V9h2V8h2V7h2V6h2z"/>
+  <path fill="#e3dcff" d="M16 5h4v1h-4v1h-2v1h-2v1h-2v1H8V9h2V8h2V7h2V6h2zM20 6h2v1h-2zM22 7h2v1h-2z"/>
+  <path fill="#7964dc" d="M16 8h4v1h2v1h-2v1h-4v-1h-2V9h2z"/>
+  <path fill="#5142ab" d="M16 8h4v1h-4z"/>
+  <path fill="#8584f6" d="M8 11h2v1h2v1h2v1h2v1h1v10h-1v-1h-2v-1h-2v-1h-2v-1H8z"/>
+  <path fill="#c8cfff" d="M8 11h2v1h2v1h2v1h2v1h1v1h-2v-1h-2v-1h-2v-1H9v5H8z"/>
+  <path fill="#6754c2" d="M8 20h2v1h2v1h2v1h2v1h1v1h-1v-1h-2v-1h-2v-1h-2v-1H8z"/>
+  <path fill="#5341aa" d="M26 11h2v10h-2v1h-2v1h-2v1h-2v1h-1V15h1v-1h2v-1h2v-1h2z"/>
+  <path fill="#8163db" d="M26 11h2v1h-2v1h-2v1h-2v1h-2v1h-1v-1h1v-1h2v-1h2v-1h2z"/>
+  <path fill="#c7a5ff" d="M25 15h1v3h-1v1h-2v1h-1v-3h1v-1h2z"/>
+  <path fill="#ffb755" d="M31 3h1v2h2v1h-2v2h-1v-2h-2v-1h2z"/>
+  <path fill="#8097fc" d="M4 16h1v2h2v1h-2v2h-1v-2h-2v-1h2z"/>
+  <path fill="#f49481" d="M6 5h2v2H6zm24 19h2v2h-2z"/>
+</svg>
+</g><path transform="translate(247 16) scale(1.05)" fill="#fff1ce" d="M3 1h12v12h-3V6h-2v2H8v2H6v2H4v2H1v-3h2V9h2V7h2V5h2V4H3Z"/>
+ <path fill="#fff1ce" d="M19.88 131.13L19.88 129.25L18 129.25L18 118L21.75 118L21.75 127.38L23.63 127.38L23.63 129.25L25.50 129.25L25.50 118L29.25 118L29.25 129.25L31.13 129.25L31.13 127.38L33 127.38L33 118L36.75 118L36.75 129.25L34.88 129.25L34.88 131.13L33 131.13L33 133L29.25 133L29.25 131.13L25.50 131.13L25.50 133L21.75 133L21.75 131.13L19.88 131.13ZM42.38 114.25L42.38 119.88L44.25 119.88L44.25 118L49.88 118L49.88 119.88L51.75 119.88L51.75 133L48 133L48 121.75L42.38 121.75L42.38 133L38.63 133L38.63 114.25L42.38 114.25ZM53.63 118L53.63 114.25L57.38 114.25L57.38 118L53.63 118ZM53.63 133L53.63 119.88L57.38 119.88L57.38 133L53.63 133ZM63 118L63 119.88L64.88 119.88L64.88 118L68.63 118L68.63 119.88L72.38 119.88L72.38 118L76.13 118L76.13 119.88L78 119.88L78 133L74.25 133L74.25 121.75L70.50 121.75L70.50 133L66.75 133L66.75 121.75L63 121.75L63 133L59.25 133L59.25 118L63 118Z"><title>whim</title></path>
+ <rect x="19" y="151" width="9" height="9" fill="#c7afff"/><text x="37" y="161" font-size="15" font-weight="500" fill="#becdee" >Java</text>
+    <path transform="translate(161 148) scale(0.9)" fill="#ffbf75" d="M6 0h3v4h2v1h4v2h-2v2h-2v2h1v4H9v-2H6v2H3v-4h1V9H2V7H0V5h4V4h2Z"/><text x="182" y="161" font-size="14" font-weight="600" fill="#fff1ce" >2</text>
+    <path transform="translate(218 148) scale(0.9)" fill="#aabfea" d="M1 0h5v5H5v2h6V5h-1V0h5v5h-2v4H9v2h1v5H5v-5h2V9H3V5H1Z"/><text x="239" y="161" font-size="14" font-weight="600" fill="#fff1ce" >1</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 56" width="108" height="56" role="img">
+<title>Vue</title>
+<style>text{font-family:"Segoe UI",Arial,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+@keyframes float{50%{transform:translateY(-3px)}}
+@keyframes glimmer{0%,100%{opacity:.43}50%{opacity:1}}
+.star{animation:glimmer 3s steps(6) infinite}.float{animation:float 4.6s steps(4) infinite}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path d="M12 0H96v4h8v8h4V44h-4v8h-8v4H12v-4H4v-8H0V12h4V4h8Z" fill="#394e80"/><path d="M12 0H92v4h8v8h4V40h-4v8h-8v4H12v-4H4v-8H0V12h4V4h8Z" transform="translate(2 2)" fill="#192952"/><path fill="#72ddbc" d="M36.86 32.57L36.86 30.43L39 30.43L39 17.57L43.29 17.57L43.29 32.57L41.14 32.57L41.14 34.71L39 34.71L39 36.86L36.86 36.86L36.86 39L34.71 39L34.71 36.86L32.57 36.86L32.57 34.71L30.43 34.71L30.43 32.57L28.29 32.57L28.29 17.57L32.57 17.57L32.57 30.43L34.71 30.43L34.71 32.57L36.86 32.57ZM54 36.86L54 39L47.57 39L47.57 36.86L45.43 36.86L45.43 21.86L49.71 21.86L49.71 34.71L56.14 34.71L56.14 21.86L60.43 21.86L60.43 39L56.14 39L56.14 36.86L54 36.86ZM62.57 36.86L62.57 24L64.71 24L64.71 21.86L75.43 21.86L75.43 24L77.57 24L77.57 32.57L66.86 32.57L66.86 34.71L77.57 34.71L77.57 36.86L75.43 36.86L75.43 39L64.71 39L64.71 36.86L62.57 36.86ZM66.86 26.14L66.86 28.29L73.29 28.29L73.29 26.14L66.86 26.14Z"><title>Vue</title></path>
+</svg>

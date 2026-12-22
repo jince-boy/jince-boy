@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 32" shape-rendering="crispEdges">
+  <title>OpenDesktop</title>
+  <path fill="#7182cd" opacity=".22" d="M8 28h20v1h3v1h-3v1H8v-1H5v-1h3z"/>
+  <path fill="#282648" d="M6 4h24v1h1v1h1v16h-1v1h-1v1h-8v2h3v1h1v2H10v-2h1v-1h3v-2H6v-1H5v-1H4V6h1V5h1z"/>
+  <path fill="#f8c292" d="M6 6h24v16H6zM16 24h4v3h-4zm-4 3h12v1H12z"/>
+  <path fill="#fff0c9" d="M6 6h23v1H7v14H6zm1 14h21v1H7z"/>
+  <path fill="#c07669" d="M29 7h1v15h-2v-1h1zM16 24h4v1h-4z"/>
+  <path fill="#403663" d="M7 7h22v13H7zm9 14h4v1h-4z"/>
+  <path fill="#5d6cca" d="M8 8h20v11H8z"/>
+  <path fill="#a999ec" d="M8 11h20v8H8z"/>
+  <path fill="#ff9587" d="M8 14h20v5H8z"/>
+  <path fill="#ffd989" d="M20 12h3v1h1v3h-5v-3h1z"/>
+  <path fill="#5756ae" d="M8 15h3v-1h2v-1h2v1h2v1h1v1h5v-1h2v-1h3v5H8z"/>
+  <path fill="#32376e" d="M8 16h4v-1h1v1h3v1h3v1h3v-1h3v-1h3v3H8z"/>
+  <path fill="#ffefd1" d="M10 9h1v1h-1zm5 1h2v1h-2zm10-1h1v1h-1z"/>
+  <path fill="#ffb759" d="M2 9h1v2h2v1H3v2H2v-2H0v-1h2zM32 2h2v2h-2z"/>
+  <path fill="#ab90ee" d="M32 21h1v2h2v1h-2v2h-1v-2h-2v-1h2zM5 25h2v2H5z"/>
+</svg>

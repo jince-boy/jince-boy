@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 56" width="108" height="56" role="img">
+<title>PHP</title>
+<style>text{font-family:"Segoe UI",Arial,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+@keyframes float{50%{transform:translateY(-3px)}}
+@keyframes glimmer{0%,100%{opacity:.43}50%{opacity:1}}
+.star{animation:glimmer 3s steps(6) infinite}.float{animation:float 4.6s steps(4) infinite}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path d="M12 0H96v4h8v8h4V44h-4v8h-8v4H12v-4H4v-8H0V12h4V4h8Z" fill="#394e80"/><path d="M12 0H92v4h8v8h4V40h-4v8h-8v4H12v-4H4v-8H0V12h4V4h8Z" transform="translate(2 2)" fill="#192952"/><path fill="#bcacff" d="M28.29 39L28.29 17.57L41.14 17.57L41.14 19.71L43.29 19.71L43.29 30.43L41.14 30.43L41.14 32.57L32.57 32.57L32.57 39L28.29 39ZM39 28.29L39 21.86L32.57 21.86L32.57 28.29L39 28.29ZM49.71 17.57L49.71 26.14L56.14 26.14L56.14 17.57L60.43 17.57L60.43 39L56.14 39L56.14 30.43L49.71 30.43L49.71 39L45.43 39L45.43 17.57L49.71 17.57ZM62.57 39L62.57 17.57L75.43 17.57L75.43 19.71L77.57 19.71L77.57 30.43L75.43 30.43L75.43 32.57L66.86 32.57L66.86 39L62.57 39ZM73.29 28.29L73.29 21.86L66.86 21.86L66.86 28.29L73.29 28.29Z"><title>PHP</title></path>
+</svg>
